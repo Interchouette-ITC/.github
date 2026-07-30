@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Information Technology Company</strong><br />
-  <em>Internet, c’est chouette.</em>
+  <em>Internet, c’est chouette!</em>
 </p>
 
 <p align="center">
