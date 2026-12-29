@@ -1,6 +1,6 @@
 <!-- Placeholder: this mascot image will be swapped for the new logo once the Interchouette rebrand is finished. -->
 <p align="center">
-  <img src="itcy-owl.webp" alt="ITCy, the Interchouette ITC owl, typing on a laptop covered in dev stickers" width="320" />
+  <img src="itcy-owl.webp" alt="ITCy, the Interchouette ITC owl, waving above the interchouette.net logo" width="320" />
 </p>
 
 <h1 align="center">Interchouette ITC</h1>
