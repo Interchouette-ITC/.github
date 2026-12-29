@@ -30,7 +30,7 @@ We build with a Rust-first bias and care about clean architecture, tests that st
 - **Systems and security**: [InterFire](https://github.com/Interchouette-ITC/InterFire), a Linux-first Rust application firewall; [kms-secp256k1-api](https://github.com/Interchouette-ITC/kms-secp256k1-api), custodial AWS KMS secp256k1 key generation and signing.
 - **Casper tooling**: [casper-rust-wasm-sdk](https://github.com/Interchouette-ITC/casper-rust-wasm-sdk), [ceps-rust-ts-client](https://github.com/Interchouette-ITC/ceps-rust-ts-client), [ceps-rust-api](https://github.com/Interchouette-ITC/ceps-rust-api), [casper-deployer](https://github.com/Interchouette-ITC/casper-deployer) and [casper-nctl-2-docker](https://github.com/Interchouette-ITC/casper-nctl-2-docker).
 - **Websites**: [pavelilava](https://github.com/Interchouette-ITC/pavelilava), portfolio, showroom and commission site for artist Pavel Ilava ([pavelilava.devs.surf](https://pavelilava.devs.surf)).
-- **Markets**: [OpenTrading](https://github.com/Interchouette-ITC/OpenTrading), a trading workstation for multi-exchange charting and technical analysis ([open-trading.ai](https://open-trading.ai)); [tvscreener-rs](https://github.com/Interchouette-ITC/tvscreener-rs).
+- **Markets**: [OpenTrading](https://github.com/open-trading-ai/OpenTrading), a trading workstation for multi-exchange charting and technical analysis ([open-trading.ai](https://open-trading.ai)).
 
 See also [rust.contact](https://rust.contact), our home for Rust products and tools, and our images on [Docker Hub](https://hub.docker.com/u/interchouette).
 
